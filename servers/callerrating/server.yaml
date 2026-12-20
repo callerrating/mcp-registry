@@ -1,0 +1,16 @@
+name: callerrating
+type: remote
+meta:
+  category: search
+  tags:
+    - search
+    - phone
+    - spam
+    - remote
+about:
+  title: CallerRating
+  description: Who called me? Free international phone number lookup with owner, spam verdict and user reviews. No API key needed.
+  icon: https://callerrating.com/hub/favicon.svg
+remote:
+  transport_type: streamable-http
+  url: https://callerrating.com/mcp
